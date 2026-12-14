@@ -1,0 +1,1 @@
+export const DEFAULT_MARQUEE_DURATION_S = 40

@@ -1,0 +1,1 @@
+export { GemaMark } from './GemaMark'

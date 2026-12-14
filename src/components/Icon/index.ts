@@ -1,0 +1,5 @@
+export { ClockIcon } from './ClockIcon'
+export { CloseIcon } from './CloseIcon'
+export { SearchIcon } from './SearchIcon'
+export { UsersIcon } from './UsersIcon'
+export type { IconProps } from './types'

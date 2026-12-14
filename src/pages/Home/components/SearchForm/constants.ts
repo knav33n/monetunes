@@ -1,0 +1,1 @@
+export const DEFAULT_LOADING_MS = 1600
